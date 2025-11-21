@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\unity program\\shader test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{95CC8095-1C90-D1F2-412A-8EEDD5D35D95}|Assembly-CSharp.csproj|D:\\unity program\\shader test\\assets\\art\\interactiveshield\\shader\\forcefield.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{95CC8095-1C90-D1F2-412A-8EEDD5D35D95}|Assembly-CSharp.csproj|solutionrelative:assets\\art\\interactiveshield\\shader\\forcefield.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95CC8095-1C90-D1F2-412A-8EEDD5D35D95}|Assembly-CSharp.csproj|d:\\unity program\\shader test\\assets\\art\\interactiveshield\\shader\\energyshield.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{95CC8095-1C90-D1F2-412A-8EEDD5D35D95}|Assembly-CSharp.csproj|solutionrelative:assets\\art\\interactiveshield\\shader\\energyshield.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95CC8095-1C90-D1F2-412A-8EEDD5D35D95}|Assembly-CSharp.csproj|D:\\unity program\\shader test\\assets\\ase test 2\\shader 2.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{95CC8095-1C90-D1F2-412A-8EEDD5D35D95}|Assembly-CSharp.csproj|solutionrelative:assets\\ase test 2\\shader 2.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95CC8095-1C90-D1F2-412A-8EEDD5D35D95}|Assembly-CSharp.csproj|D:\\unity program\\shader test\\assets\\ase\u63D2\u4EF6\\dissolvecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95CC8095-1C90-D1F2-412A-8EEDD5D35D95}|Assembly-CSharp.csproj|solutionrelative:assets\\ase\u63D2\u4EF6\\dissolvecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95CC8095-1C90-D1F2-412A-8EEDD5D35D95}|Assembly-CSharp.csproj|D:\\unity program\\shader test\\assets\\art\\interactiveshield\\script\\forcefield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95CC8095-1C90-D1F2-412A-8EEDD5D35D95}|Assembly-CSharp.csproj|solutionrelative:assets\\art\\interactiveshield\\script\\forcefield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ForceField.shader",
+              "DocumentMoniker": "D:\\unity program\\shader test\\Assets\\Art\\InteractiveShield\\Shader\\ForceField.shader",
+              "RelativeDocumentMoniker": "Assets\\Art\\InteractiveShield\\Shader\\ForceField.shader",
+              "ToolTip": "D:\\unity program\\shader test\\Assets\\Art\\InteractiveShield\\Shader\\ForceField.shader",
+              "RelativeToolTip": "Assets\\Art\\InteractiveShield\\Shader\\ForceField.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-11-19T09:28:18.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EnergyShield.shader",
+              "DocumentMoniker": "D:\\unity program\\shader test\\Assets\\Art\\InteractiveShield\\Shader\\EnergyShield.shader",
+              "RelativeDocumentMoniker": "Assets\\Art\\InteractiveShield\\Shader\\EnergyShield.shader",
+              "ToolTip": "D:\\unity program\\shader test\\Assets\\Art\\InteractiveShield\\Shader\\EnergyShield.shader",
+              "RelativeToolTip": "Assets\\Art\\InteractiveShield\\Shader\\EnergyShield.shader",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAowKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-11-19T09:28:13.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ForceField.cs",
+              "DocumentMoniker": "D:\\unity program\\shader test\\Assets\\Art\\InteractiveShield\\Script\\ForceField.cs",
+              "RelativeDocumentMoniker": "Assets\\Art\\InteractiveShield\\Script\\ForceField.cs",
+              "ToolTip": "D:\\unity program\\shader test\\Assets\\Art\\InteractiveShield\\Script\\ForceField.cs",
+              "RelativeToolTip": "Assets\\Art\\InteractiveShield\\Script\\ForceField.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:00:13.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DissolveController.cs",
+              "DocumentMoniker": "D:\\unity program\\shader test\\Assets\\ASE\u63D2\u4EF6\\DissolveController.cs",
+              "RelativeDocumentMoniker": "Assets\\ASE\u63D2\u4EF6\\DissolveController.cs",
+              "ToolTip": "D:\\unity program\\shader test\\Assets\\ASE\u63D2\u4EF6\\DissolveController.cs",
+              "RelativeToolTip": "Assets\\ASE\u63D2\u4EF6\\DissolveController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAADwvxMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T01:45:30.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "shader 2.shader",
+              "DocumentMoniker": "D:\\unity program\\shader test\\Assets\\ase test 2\\shader 2.shader",
+              "RelativeDocumentMoniker": "Assets\\ase test 2\\shader 2.shader",
+              "ToolTip": "D:\\unity program\\shader test\\Assets\\ase test 2\\shader 2.shader",
+              "RelativeToolTip": "Assets\\ase test 2\\shader 2.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-10-09T01:26:17.463Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
